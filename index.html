@@ -1,0 +1,2248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- LIBRARIES -->
+            <!-- BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+            <!--// BOOTSTRAP //-->
+
+            <!-- GOOGLE FONT -->
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+            <!--// GOOGLE FONT //-->
+        <style>
+            body{
+                font-family: 'Almarai', sans-serif;
+            }
+            .bg-primary{
+                background: #1d438a !important;
+                color: white;
+            }
+            .bg-secondary{
+                background: #122c5e !important;
+                color: white;
+            }
+            #header-background{
+                background-image: url("pattern.png");
+            }
+            #header{
+                clip-path: polygon(0 0, 100% 0%, 100% 100%, 0 80%);
+                border-bottom: solid 20px #163774;
+            }
+            #logo-header{
+                position: absolute;
+                z-index: 999;
+                top:  50px;
+            }
+            #logo-img{
+                height: 240px;
+                left: 60%;
+                -webkit-filter: drop-shadow(5px 5px 30px #222);
+                filter: drop-shadow(5px 5px 30px #222);
+            }
+            /* Responsive fixes for mobile & tablet only */
+@media (max-width: 991.98px) {
+    #header .p-5 {
+        margin-right: 20px !important;
+        padding: 1.5rem !important;
+    }
+    #header .p-5 h1:first-child {
+        font-size: 32px !important;
+    }
+    #header .p-5 h1:last-child {
+        font-size: 45px !important;
+    }
+    #logo-img {
+        height: 150px !important;
+        left: 50% !important;
+    }
+    #header {
+        height: 12rem !important;
+    }
+    .container {
+        padding: 0 10px;
+    }
+    .p-5 {
+        padding: 1rem !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    #logo-img {
+        height: 110px !important;
+    }
+    #header {
+        height: 10rem !important;
+    }
+    #header .p-5 h1:first-child {
+        font-size: 24px !important;
+    }
+    #header .p-5 h1:last-child {
+        font-size: 34px !important;
+    }
+    .col-sm-2 {
+        font-size: 13px;
+    }
+}
+        </style>
+</head>
+<body>
+    <!-- LOGO HEADER -->
+    <div id="logo-header">
+        <img src="logo.png" alt="" id="logo-img">
+    </div>
+    <!--// LOGO HEADER //-->
+
+
+    <!-- HEADER -->
+    <div id="header" style="height: 15rem;" class="bg-primary">
+        <div id="header-background" style="width: 100%; height: 100%;">
+            <div class="p-5" style="direction: rtl; font-size: 50px; margin-right: 100px; color: white;">
+                <h1 style="font-size: 50px; font-weight: 800;">كأس</h1>
+                <h1 style="font-size: 70px; font-weight: 800;">العالم</h1>
+            </div>
+        </div>
+    </div>
+    <!--// HEADER //-->
+
+
+    <!-- UNITED WORLD -->
+    <div class="d-flex justify-content-center" style="margin-top: -80px;">
+        <img src="united-word.png" alt="" style="width: 400px;">
+    </div>
+    <!--// UNITED WORLD //-->
+
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <!-- STANDINGS -->
+        <div class="p-5 mt-1">
+            <!-- TITLE ROW -->
+            <div class="row" style="text-align: center;">
+                <h1>
+                    <b>
+                    المجموعات
+                    </b>
+                </h1>
+                <hr>
+            </div>
+            <!--// TITLE ROW //-->
+
+            <!-- STANDINGS ROW -->
+            <div class="row" id="standings">
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (A)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/3840px-Flag_of_Mexico.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>MEX</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/3840px-Flag_of_South_Africa.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>ZAF</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>KOR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/250px-Flag_of_the_Czech_Republic.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>CZE</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (B)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Canada.svg/960px-Flag_of_Canada.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>CAN</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/1280px-Flag_of_Bosnia_and_Herzegovina.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>BIH</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://t3.ftcdn.net/jpg/02/94/35/70/360_F_294357079_QjlIfj5Qq8LosaaNFMIk9wC3bFhmy9WF.jpg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>QAT</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://content.app-sources.com/s/39330979433008693/uploads/store/Switzerland-flag-1-5957046.jpg?format=webp" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>SUI</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (C)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1280px-Flag_of_Brazil.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>BRA</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://lh4.googleusercontent.com/proxy/9_87W1VSB9hPc6byBr1zHsTQZo-qVaReAE3Yqup68Z5nYnMPBJUvi9g5rB2mu-UTDRVWVdGQ9k1h7dORb-JSmduANYU9BtRb" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>MAR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" tyle="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/5/56/Flag_of_Haiti.svg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>HIT</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Scotland.svg/960px-Flag_of_Scotland.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>SCO</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (D)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://cdn.britannica.com/33/4833-050-F6E415FE/Flag-United-States-of-America.jpg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>USA</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://elmersflag.com/wp-content/uploads/2013/08/paraguay-flag.jpg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>PAR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1280px-Flag_of_Australia_%28converted%29.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>AUS</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://cdn.britannica.com/82/4782-050-8129909C/Flag-Turkey.jpg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>TUR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (E)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://m.media-amazon.com/images/I/51Un9PQTYxL._AC_UF350,350_QL80_.jpg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>GER</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/0/02/Flag_Of_Ecuador_Original_Version.svg.ecu.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>ECU</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlJ6CbEUW7M6FZUZrH5Zgzws1V5jl8jvznFg&s" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>CIV</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://flagpedia.net/data/flags/w1600/cw.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>CUW</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (F)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/3840px-Flag_of_the_Netherlands.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>NED</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJu5iQd6CTT4N7AhBZwAN8XgNCyGoejwIE-w&s" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>JPN</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4c/Flag_of_Sweden.svg/1280px-Flag_of_Sweden.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>SWE</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/3840px-Flag_of_Tunisia.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>TUN</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (G)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu9HZ6gFryWeaZj6mFjrF9ktArn3cr2tS2Tw&s" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>BEL</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/1280px-Flag_of_Egypt.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>EGY</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/960px-Flag_of_Iran.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>IRN</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/960px-Flag_of_New_Zealand.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>NZL</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (H)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/8/89/Bandera_de_Espa%C3%B1a.svg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>ESP</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Cape_Verde.svg/3840px-Flag_of_Cape_Verde.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>CPV</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/960px-Flag_of_Saudi_Arabia.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>KSA</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpa2WUFbcL5iwqA3sAHqkNKTlNuWs2bAuKPg&s" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>URU</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (I)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/1280px-Flag_of_France.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>FRA</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/960px-Flag_of_Senegal.svg.png?_=20230412050740" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>SEN</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/960px-Flag_of_Iraq.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>IRQ</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/1280px-Flag_of_Norway.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>NOR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (J)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/3840px-Flag_of_Argentina.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>ARG</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/960px-Flag_of_Algeria.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>ALG</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Austria.svg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>AUT</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://thumbs.dreamstime.com/b/national-jordan-flag-fabric-surface-textured-background-texture-hashemite-kingdom-asian-country-state-symbol-296582738.jpg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>JOR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (K)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/3840px-Flag_of_Portugal.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>POR</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://africa.sis.gov.eg/media/1405/congo-dr.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>COD</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Uzbekistan.svg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>UZB</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/330px-Flag_of_Colombia.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>COL</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+                <!-- STANDING COL -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow border-none">
+                    <div class="card-header bg-primary" style="text-align: center;">
+                    <b>Group (L)</b>
+                    </div>
+                    <div class="row m-0 bg-secondary">
+                        <div class="col-4" style="text-align: center;">
+                            team
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            W
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            L
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            D
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            Pts
+                        </div>
+                    </div>
+                    <!-- TEAMS -->
+                <ul class="list-group list-group-flush">
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/960px-Flag_of_England.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>ENG</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                    
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Flag_of_Croatia.svg" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>CRO</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/1280px-Flag_of_Ghana.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>GHA</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+
+                    <!-- TEAM -->
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-4 d-flex justify-content-center align-itmes-center" style="text-align: center;">
+                            <span class="flag">
+                                <img 
+                                    style="width: 30px; height: 30px;"
+                                    class="rounded-circle"
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/330px-Flag_of_Panama.svg.png" alt=""
+                                >
+                            </span>
+                            <h6 style="margin: auto 4px;">
+                                <b>PAN</b>
+                            </h6>
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            0
+                        </div>
+
+                        <div class="col-2" style="text-align: center;">
+                            <b>0</b>
+                        </div>
+                        </div>
+                    </li>
+                    <!--// TEAM //-->
+                </ul>
+                    <!--// TEAMS //-->
+                    </div>
+                </div>
+                <!--// STANDING COL //-->
+
+
+
+
+
+                
+            </div>
+            <!--// STANDINGS ROW //-->
+        </div>
+        <!--// STANDINGS //-->
+    </div>
+    <!--// MAIN CONTENT //-->
+</body>
+</html>
